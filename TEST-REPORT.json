@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "date": "2026-11-28",
+  "module": "vehicle.local",
+  "version": "0.1.0",
+  "result": "PASS",
+  "tests": [
+    "vehicle lifecycle/native contract tests",
+    "vehicle UI tests",
+    "user ground vehicle test",
+    "user flight controls and T dismount test"
+  ],
+  "client_scope": "Chinese client; other game versions and regions not independently verified",
+  "package_scope": "Standalone optional module, no game assets, account data or runtime configuration"
+}
